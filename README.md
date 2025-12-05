@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there 👋 I'm Asad
 
-<!--
-**mtf24003514-Asad/mtf24003514-Asad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineer** specializing in **JavaScript (Node.js, React)** and **Python (Django)** with strong experience in **PostgreSQL**, **AWS**, **Docker**, and **container orchestration**.
 
-Here are some ideas to get you started:
+## 🚀 Core Skills
+- **Frontend:** React, Next.js  
+- **Backend:** Node.js, Express, Django, DRF  
+- **Database:** PostgreSQL, MongoDB  
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, CI/CD  
+- **Other:** Microservices, API design, clean architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Learning
+- Advanced AWS  
+- Distributed systems  
+- System design
+
+## 📫 Contact
+- Email: *mtf24003514@ue,edu.pk*
+
+Thanks for visiting! 🚀
